@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Daymargin Support</title>
+<style>
+  :root { --bg:#fff; --fg:#1c1c1e; --muted:#48484a; --line:#d1d1d6; --link:#0a58ca; --mark:#fff3b0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#000; --fg:#f2f2f7; --muted:#c7c7cc; --line:#3a3a3c; --link:#6cb4ff; --mark:#5c4b00; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font: 1.0625rem/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: .5rem 0 1rem; }
+  h2 { font-size: 1.5rem; margin: 3rem 0 .25rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.15rem; margin: 1.75rem 0 .5rem; }
+  h4 { font-size: 1.05rem; margin: 1.25rem 0 .35rem; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem; }
+  footer a { display: inline-block; padding: .6rem 0; margin-right: 1.25rem; }
+  a { color: var(--link); text-underline-offset: .15em; }
+  a:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; border-radius: 3px; }
+  nav ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+  nav a { display: inline-flex; align-items: center; min-height: 44px; line-height: 1.2; padding: 0 .9rem; border: 1px solid var(--line);
+          border-radius: 999px; text-decoration: none; }
+  ul { padding-left: 1.25rem; }
+  section li + li { margin-top: .35rem; }
+  .table { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: .55rem .6rem; border: 1px solid var(--line); }
+  thead th { font-weight: 600; }
+  tbody th { font-weight: 400; }
+  @media (max-width: 40rem) {
+    table, thead, tbody, tr, th, td { display: block; }
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    tr { border: 1px solid var(--line); border-radius: 10px; margin-bottom: .75rem; padding: .25rem 0; }
+    th, td { border: 0; }
+    tbody th { font-weight: 600; }
+    td::before { content: attr(data-label); display: block; font-size: .85rem; font-weight: 600; color: var(--muted); }
+  }
+  mark { background: var(--mark); color: inherit; }
+  .top { margin-top: 1.5rem; font-size: .95rem; }
+  .muted { color: var(--muted); }
+</style>
+</head>
+<body>
+<main id="top">
+<h1>Daymargin Support</h1>
+<nav aria-label="Language"><ul><li><a href="#en" lang="en" hreflang="en">English</a></li><li><a href="#de" lang="de" hreflang="de">Deutsch</a></li><li><a href="#nb" lang="nb" hreflang="nb">Norsk</a></li><li><a href="#sv" lang="sv" hreflang="sv">Svenska</a></li><li><a href="#da" lang="da" hreflang="da">Dansk</a></li><li><a href="#tr" lang="tr" hreflang="tr">Türkçe</a></li></ul></nav>
+<section id="en" lang="en" aria-labelledby="h-en">
+<h2 id="h-en">English</h2>
+<p>Need help with Daymargin? Write to us at <a href="mailto:daymargin@icloud.com">daymargin@icloud.com</a>. We usually reply within a few days.</p>
+<h3>Common questions</h3>
+<h4>How does blocking work, and how do I stop a focus?</h4>
+<p>You choose the apps and websites to block. Daymargin then blocks them through Apple's Screen Time system, right now, for a set time, or on a schedule. To stop a focus, open Daymargin and choose End Focus. A focus ends by itself when its time is over.</p>
+<h4>How does strict focus end?</h4>
+<p>Strict focus is a Pro feature. It is available only for a timed focus of up to 4 hours. It ends only when its time ends, and the app has no way to end it earlier. As a last resort you can turn off Daymargin's Screen Time access in iOS Settings. Daymargin is then no longer allowed to block anything.</p>
+<h4>How do breaks work?</h4>
+<p>You can take a break from the block screen. On Free you get 3 breaks of 5 minutes each day. With Pro you set the number and the length yourself. When a break ends, the block comes back, even if you are still in the app. There are no breaks during a strict focus.</p>
+<h4>Why does the block screen not show the app name?</h4>
+<p>The block screen says "This app is blocked right now." without the name. iOS gives the screen the app name only in English, which would mix languages on your screen. Daymargin leaves the name out so the screen stays in one language.</p>
+<h4>What happens when the trial ends?</h4>
+<p>Every new install starts with 7 days of Pro. You do not sign up and you do not pay, and nothing is charged when the trial ends. After the trial you continue on Free. Free keeps 2 apps or websites and 1 schedule, and you choose which ones. The rest is saved, not deleted, and comes back if you get Pro. Category blocking and strict focus switch off. The Month and All views in Progress are locked, and your history stays. A focus that is already running continues until it ends.</p>
+<h4>How do I restore my purchase?</h4>
+<p>Open Daymargin, go to Settings and choose Restore Purchases. Sign in with the same Apple Account you used to buy Pro and check that you are online. Purchases and refunds are handled by Apple. If restoring does not work, write to us.</p>
+<h4>How do I move to a new iPhone?</h4>
+<p>Daymargin moves with your iOS backup. Your schedules and settings come along. An active focus or break does not carry over, and the breaks for that day count as used. Apple's selection of apps can be tied to the old iPhone. If Daymargin asks you to select your apps again, do that once. Your schedules stay and wait until you have.</p>
+<h4>How do I contact you?</h4>
+<p>Write to <a href="mailto:daymargin@icloud.com">daymargin@icloud.com</a>. Tell us your iPhone model and iOS version. Please do not send app names or screenshots of your private content.</p>
+<h3>Privacy</h3>
+<p>How Daymargin handles data is described in the <a href="privacy.html#en">privacy policy</a>.</p>
+<p class="top"><a href="#top">↑ Back to top</a></p>
+</section>
+<section id="de" lang="de" aria-labelledby="h-de">
+<h2 id="h-de">Deutsch</h2>
+<p>Brauchst du Hilfe mit Daymargin? Schreib uns an <a href="mailto:daymargin@icloud.com">daymargin@icloud.com</a>. Wir antworten meist innerhalb weniger Tage.</p>
+<h3>Häufige Fragen</h3>
+<h4>Wie funktioniert das Sperren, und wie beende ich einen Fokus?</h4>
+<p>Du wählst die Apps und Websites, die gesperrt werden sollen. Daymargin sperrt sie über das System Bildschirmzeit von Apple: sofort, für eine festgelegte Zeit oder nach einem Zeitplan. Um einen Fokus zu beenden, öffne Daymargin und wähle Fokus beenden. Ein Fokus endet von selbst, wenn seine Zeit abgelaufen ist.</p>
+<h4>Wie endet der strikte Fokus?</h4>
+<p>Der strikte Fokus ist eine Pro-Funktion. Es gibt ihn nur für einen Fokus mit Zeitlimit von bis zu 4 Stunden. Er endet erst, wenn seine Zeit vorbei ist. In der App gibt es keine Möglichkeit, ihn früher zu beenden. Als letzten Ausweg kannst du den Bildschirmzeit-Zugriff von Daymargin in den iOS-Einstellungen ausschalten. Dann darf Daymargin nichts mehr sperren.</p>
+<h4>Wie funktionieren Pausen?</h4>
+<p>Du kannst auf dem Sperrbildschirm eine Pause machen. Mit Free hast du pro Tag 3 Pausen zu je 5 Minuten. Mit Pro legst du Anzahl und Länge selbst fest. Wenn eine Pause endet, gilt die Sperre wieder, auch wenn du noch in der App bist. Während eines strikten Fokus gibt es keine Pausen.</p>
+<h4>Warum zeigt der Sperrbildschirm den App-Namen nicht?</h4>
+<p>Der Sperrbildschirm sagt „Diese App ist gerade gesperrt." ohne Namen. iOS liefert dem Bildschirm den App-Namen nur auf Englisch, und das würde zwei Sprachen mischen. Daymargin lässt den Namen weg, damit der Bildschirm in einer Sprache bleibt.</p>
+<h4>Was passiert nach der Testphase?</h4>
+<p>Jede neue Installation beginnt mit 7 Tagen Pro. Du meldest dich nicht an und zahlst nichts, und am Ende wird nichts abgebucht. Danach nutzt du Free. Free behält 2 Apps oder Websites und 1 Zeitplan, und du wählst, welche. Der Rest wird gespeichert, nicht gelöscht, und kommt zurück, wenn du Pro holst. Das Sperren von Kategorien und der strikte Fokus werden ausgeschaltet. Die Ansichten Monat und Gesamt im Fortschritt sind gesperrt, dein Verlauf bleibt erhalten. Ein laufender Fokus läuft bis zu seinem Ende weiter.</p>
+<h4>Wie stelle ich meinen Kauf wieder her?</h4>
+<p>Öffne Daymargin, gehe zu den Einstellungen und wähle Käufe wiederherstellen. Melde dich mit derselben Apple-ID an, mit der du Pro gekauft hast, und achte auf eine Internetverbindung. Käufe und Rückerstattungen übernimmt Apple. Wenn das Wiederherstellen nicht klappt, schreib uns.</p>
+<h4>Wie wechsle ich auf ein neues iPhone?</h4>
+<p>Daymargin zieht mit deinem iOS-Backup um. Zeitpläne und Einstellungen kommen mit. Ein aktiver Fokus oder eine aktive Pause wird nicht übernommen, und die Pausen dieses Tages gelten als verbraucht. Die Auswahl der Apps von Apple kann an das alte iPhone gebunden sein. Wenn Daymargin dich bittet, deine Apps neu zu wählen, tu das einmal. Deine Zeitpläne bleiben erhalten und warten, bis du es getan hast.</p>
+<h4>Wie erreiche ich euch?</h4>
+<p>Schreib an <a href="mailto:daymargin@icloud.com">daymargin@icloud.com</a>. Nenne uns dein iPhone-Modell und die iOS-Version. Bitte schicke keine App-Namen und keine Screenshots mit privaten Inhalten.</p>
+<h3>Datenschutz</h3>
+<p>Wie Daymargin mit Daten umgeht, steht in der <a href="privacy.html#de">Datenschutzerklärung</a>.</p>
+<p class="top"><a href="#top">↑ Nach oben</a></p>
+</section>
+<section id="nb" lang="nb" aria-labelledby="h-nb">
+<h2 id="h-nb">Norsk</h2>
+<p>Trenger du hjelp med Daymargin? Skriv til oss på <a href="mailto:daymargin@icloud.com">daymargin@icloud.com</a>. Vi svarer vanligvis innen noen dager.</p>
+<h3>Vanlige spørsmål</h3>
+<h4>Hvordan fungerer blokkeringen, og hvordan stopper jeg et fokus?</h4>
+<p>Du velger appene og nettstedene som skal blokkeres. Daymargin blokkerer dem gjennom Apples Skjermtid-system: med en gang, i en bestemt tid eller etter en timeplan. For å stoppe et fokus åpner du Daymargin og velger Avslutt fokus. Et fokus slutter av seg selv når tiden er ute.</p>
+<h4>Hvordan slutter strengt fokus?</h4>
+<p>Strengt fokus er en Pro-funksjon. Det finnes bare for et fokus med tid, opptil 4 timer. Det slutter først når tiden er ute, og appen har ingen måte å avslutte det tidligere på. Som siste utvei kan du slå av Daymargins tilgang til Skjermtid i Innstillinger i iOS. Da kan ikke Daymargin blokkere noe lenger.</p>
+<h4>Hvordan fungerer pauser?</h4>
+<p>Du kan ta en pause fra blokkeringsskjermen. I Free får du 3 pauser på 5 minutter hver dag. Med Pro bestemmer du antall og lengde selv. Når en pause er over, kommer blokkeringen tilbake, også hvis du fortsatt er i appen. Det er ingen pauser under strengt fokus.</p>
+<h4>Hvorfor viser ikke blokkeringsskjermen appnavnet?</h4>
+<p>Skjermen sier «Denne appen er blokkert nå.» uten navn. iOS gir skjermen appnavnet bare på engelsk, og det ville blande språk på skjermen din. Daymargin utelater navnet, slik at skjermen holder seg til ett språk.</p>
+<h4>Hva skjer når prøveperioden er over?</h4>
+<p>Hver ny installasjon starter med 7 dager Pro. Du registrerer deg ikke og betaler ikke, og ingenting trekkes når prøveperioden slutter. Etterpå fortsetter du med Free. Free beholder 2 apper eller nettsteder og 1 timeplan, og du velger hvilke. Resten blir lagret, ikke slettet, og kommer tilbake hvis du får Pro. Kategoriblokkering og strengt fokus slås av. Visningene Måned og Alle i Fremgang er låst, og historikken din blir. Et fokus som allerede pågår, fortsetter til det er slutt.</p>
+<h4>Hvordan gjenoppretter jeg kjøpet mitt?</h4>
+<p>Åpne Daymargin, gå til Innstillinger og velg Gjenopprett kjøp. Logg inn med samme Apple-konto som du kjøpte Pro med, og sørg for at du er på nett. Kjøp og refusjoner håndteres av Apple. Hvis gjenopprettingen ikke fungerer, skriv til oss.</p>
+<h4>Hvordan flytter jeg til en ny iPhone?</h4>
+<p>Daymargin flytter med iOS-sikkerhetskopien din. Timeplaner og innstillinger følger med. Et aktivt fokus eller en aktiv pause tas ikke med, og pausene for den dagen regnes som brukt. Apples valg av apper kan være knyttet til den gamle iPhonen. Hvis Daymargin ber deg velge appene på nytt, gjør du det én gang. Timeplanene blir værende og venter til du har gjort det.</p>
+<h4>Hvordan kontakter jeg dere?</h4>
+<p>Skriv til <a href="mailto:daymargin@icloud.com">daymargin@icloud.com</a>. Oppgi iPhone-modell og iOS-versjon. Ikke send appnavn eller skjermbilder med privat innhold.</p>
+<h3>Personvern</h3>
+<p>Hvordan Daymargin behandler data, står i <a href="privacy.html#nb">personvernerklæringen</a>.</p>
+<p class="top"><a href="#top">↑ Til toppen</a></p>
+</section>
+<section id="sv" lang="sv" aria-labelledby="h-sv">
+<h2 id="h-sv">Svenska</h2>
+<p>Behöver du hjälp med Daymargin? Skriv till oss på <a href="mailto:daymargin@icloud.com">daymargin@icloud.com</a>. Vi svarar oftast inom några dagar.</p>
+<h3>Vanliga frågor</h3>
+<h4>Hur fungerar blockeringen, och hur avslutar jag ett fokus?</h4>
+<p>Du väljer vilka appar och webbplatser som ska blockeras. Daymargin blockerar dem via Apples system Skärmtid: direkt, under en bestämd tid eller enligt ett schema. För att avsluta ett fokus öppnar du Daymargin och väljer Avsluta fokus. Ett fokus tar slut av sig självt när tiden är ute.</p>
+<h4>Hur tar strikt fokus slut?</h4>
+<p>Strikt fokus är en Pro-funktion. Det finns bara för ett fokus med tid, upp till 4 timmar. Det tar slut först när tiden är ute, och appen har inget sätt att avsluta det tidigare. Som sista utväg kan du stänga av Daymargins åtkomst till Skärmtid i Inställningar i iOS. Då får Daymargin inte blockera något längre.</p>
+<h4>Hur fungerar pauser?</h4>
+<p>Du kan ta en paus från blockeringsskärmen. I Free får du 3 pauser på 5 minuter varje dag. Med Pro bestämmer du antal och längd själv. När en paus är slut kommer blockeringen tillbaka, även om du fortfarande är i appen. Under strikt fokus finns inga pauser.</p>
+<h4>Varför visar blockeringsskärmen inte appens namn?</h4>
+<p>Skärmen säger ”Den här appen är blockerad just nu.” utan namn. iOS ger skärmen appens namn bara på engelska, och det skulle blanda språk på din skärm. Daymargin utelämnar namnet så att skärmen håller sig till ett språk.</p>
+<h4>Vad händer när provperioden är slut?</h4>
+<p>Varje ny installation börjar med 7 dagar Pro. Du registrerar dig inte och betalar inte, och inget dras när provperioden tar slut. Sedan fortsätter du med Free. Free behåller 2 appar eller webbplatser och 1 schema, och du väljer vilka. Resten sparas, raderas inte, och kommer tillbaka om du skaffar Pro. Kategoriblockering och strikt fokus stängs av. Vyerna Månad och Alla i Framsteg låses, och din historik finns kvar. Ett fokus som redan pågår fortsätter tills det är slut.</p>
+<h4>Hur återställer jag mitt köp?</h4>
+<p>Öppna Daymargin, gå till Inställningar och välj Återställ köp. Logga in med samma Apple-konto som du köpte Pro med och se till att du är online. Köp och återbetalningar hanteras av Apple. Om återställningen inte fungerar, skriv till oss.</p>
+<h4>Hur flyttar jag till en ny iPhone?</h4>
+<p>Daymargin flyttar med din iOS-säkerhetskopia. Scheman och inställningar följer med. Ett aktivt fokus eller en aktiv paus följer inte med, och dagens pauser räknas som använda. Apples val av appar kan vara knutet till den gamla iPhone. Om Daymargin ber dig välja dina appar igen gör du det en gång. Dina scheman finns kvar och väntar tills du har gjort det.</p>
+<h4>Hur kontaktar jag er?</h4>
+<p>Skriv till <a href="mailto:daymargin@icloud.com">daymargin@icloud.com</a>. Ange din iPhone-modell och iOS-version. Skicka inte appnamn eller skärmdumpar med privat innehåll.</p>
+<h3>Integritet</h3>
+<p>Hur Daymargin hanterar data beskrivs i <a href="privacy.html#sv">integritetspolicyn</a>.</p>
+<p class="top"><a href="#top">↑ Till toppen</a></p>
+</section>
+<section id="da" lang="da" aria-labelledby="h-da">
+<h2 id="h-da">Dansk</h2>
+<p>Har du brug for hjælp til Daymargin? Skriv til os på <a href="mailto:daymargin@icloud.com">daymargin@icloud.com</a>. Vi svarer som regel inden for nogle dage.</p>
+<h3>Ofte stillede spørgsmål</h3>
+<h4>Hvordan virker blokeringen, og hvordan stopper jeg et fokus?</h4>
+<p>Du vælger de apps og websteder, der skal blokeres. Daymargin blokerer dem gennem Apples system Skærmtid: med det samme, i et bestemt tidsrum eller efter en plan. For at stoppe et fokus åbner du Daymargin og vælger Afslut fokus. Et fokus slutter af sig selv, når tiden er gået.</p>
+<h4>Hvordan slutter strengt fokus?</h4>
+<p>Strengt fokus er en Pro-funktion. Det findes kun for et fokus med tid på op til 4 timer. Det slutter først, når tiden er gået, og appen har ingen måde at afslutte det tidligere på. Som sidste udvej kan du slå Daymargins adgang til Skærmtid fra i Indstillinger i iOS. Så må Daymargin ikke blokere noget længere.</p>
+<h4>Hvordan virker pauser?</h4>
+<p>Du kan holde en pause fra blokeringsskærmen. I Free får du 3 pauser på 5 minutter hver dag. Med Pro bestemmer du selv antal og længde. Når en pause er slut, kommer blokeringen tilbage, også selvom du stadig er i appen. Der er ingen pauser under strengt fokus.</p>
+<h4>Hvorfor viser blokeringsskærmen ikke appens navn?</h4>
+<p>Skærmen siger "Denne app er blokeret lige nu." uden navn. iOS giver kun skærmen appens navn på engelsk, og det ville blande sprog på din skærm. Daymargin udelader navnet, så skærmen holder sig til ét sprog.</p>
+<h4>Hvad sker der, når prøveperioden er slut?</h4>
+<p>Hver ny installation starter med 7 dages Pro. Du opretter ingen konto og betaler ikke, og der trækkes intet, når prøveperioden slutter. Derefter fortsætter du med Free. Free beholder 2 apps eller websteder og 1 plan, og du vælger hvilke. Resten bliver gemt, ikke slettet, og kommer tilbage, hvis du får Pro. Kategoriblokering og strengt fokus slås fra. Visningerne Måned og Alle i Fremskridt er låst, og din historik bliver. Et fokus, der allerede kører, fortsætter, til det er slut.</p>
+<h4>Hvordan gendanner jeg mit køb?</h4>
+<p>Åbn Daymargin, gå til Indstillinger og vælg Gendan køb. Log ind med den samme Apple-konto, som du købte Pro med, og sørg for at være online. Køb og refusioner håndteres af Apple. Hvis gendannelsen ikke virker, så skriv til os.</p>
+<h4>Hvordan flytter jeg til en ny iPhone?</h4>
+<p>Daymargin flytter med din iOS-backup. Planer og indstillinger følger med. Et aktivt fokus eller en aktiv pause følger ikke med, og dagens pauser regnes som brugt. Apples valg af apps kan være knyttet til den gamle iPhone. Hvis Daymargin beder dig vælge dine apps igen, gør du det én gang. Dine planer bliver og venter, til du har gjort det.</p>
+<h4>Hvordan kontakter jeg jer?</h4>
+<p>Skriv til <a href="mailto:daymargin@icloud.com">daymargin@icloud.com</a>. Oplys din iPhone-model og iOS-version. Send ikke appnavne eller skærmbilleder med privat indhold.</p>
+<h3>Privatliv</h3>
+<p>Hvordan Daymargin behandler data, står i <a href="privacy.html#da">privatlivspolitikken</a>.</p>
+<p class="top"><a href="#top">↑ Til toppen</a></p>
+</section>
+<section id="tr" lang="tr" aria-labelledby="h-tr">
+<h2 id="h-tr">Türkçe</h2>
+<p>Daymargin için yardıma mı ihtiyacın var? <a href="mailto:daymargin@icloud.com">daymargin@icloud.com</a> adresine yaz. Genellikle birkaç gün içinde yanıt veririz.</p>
+<h3>Sık sorulan sorular</h3>
+<h4>Engelleme nasıl çalışır, bir odağı nasıl durdururum?</h4>
+<p>Engellenecek uygulamaları ve web sitelerini sen seçersin. Daymargin bunları Apple'ın Ekran Süresi sistemi üzerinden engeller: hemen, belirli bir süre için ya da bir zamanlamaya göre. Bir odağı durdurmak için Daymargin'i aç ve Odağı Bitir'i seç. Odak süresi dolunca kendiliğinden biter.</p>
+<h4>Sıkı odak nasıl biter?</h4>
+<p>Sıkı odak bir Pro özelliğidir. Yalnızca 4 saate kadar süreli bir odak için vardır. Yalnızca süresi dolunca biter, uygulamada onu erken bitirmenin yolu yoktur. Son çare olarak iOS Ayarlar'dan Daymargin'in Ekran Süresi erişimini kapatabilirsin. O zaman Daymargin artık hiçbir şeyi engelleyemez.</p>
+<h4>Molalar nasıl çalışır?</h4>
+<p>Engel ekranından mola verebilirsin. Free'de her gün 5 dakikalık 3 mola hakkın var. Pro'da sayıyı ve süreyi kendin belirlersin. Mola bitince, uygulamanın içinde olsan bile engel geri gelir. Sıkı odakta mola yoktur.</p>
+<h4>Engel ekranı neden uygulama adını göstermiyor?</h4>
+<p>Ekran adı olmadan "Bu uygulama şu an engelli." der. iOS uygulama adını ekrana yalnızca İngilizce verir ve bu, ekranında iki dili karıştırırdı. Daymargin ekran tek dilde kalsın diye adı yazmaz.</p>
+<h4>Deneme bitince ne olur?</h4>
+<p>Her yeni kurulum 7 gün Pro ile başlar. Kayıt olmazsın, ödeme yapmazsın ve deneme bitince hiçbir ücret alınmaz. Sonrasında Free ile devam edersin. Free 2 uygulama veya web sitesini ve 1 zamanlamayı tutar, hangilerini tutacağını sen seçersin. Gerisi silinmez, saklanır ve Pro'ya geçersen geri gelir. Kategori engeli ve sıkı odak kapanır. İlerleme'de Ay ve Tümü görünümleri kilitlenir, geçmişin korunur. Zaten süren bir odak bitene kadar devam eder.</p>
+<h4>Satın alımımı nasıl geri yüklerim?</h4>
+<p>Daymargin'i aç, Ayarlar'a git ve Satın Alımları Geri Yükle'yi seç. Pro'yu satın alırken kullandığın Apple Hesabıyla giriş yap ve çevrimiçi olduğundan emin ol. Satın alımları ve iadeleri Apple yönetir. Geri yükleme çalışmazsa bize yaz.</p>
+<h4>Yeni bir iPhone'a nasıl geçerim?</h4>
+<p>Daymargin iOS yedeğinle birlikte taşınır. Zamanlamaların ve ayarların gelir. Etkin bir odak veya mola taşınmaz ve o günün molaları kullanılmış sayılır. Apple'ın uygulama seçimi eski iPhone'a bağlı olabilir. Daymargin uygulamalarını yeniden seçmeni isterse bunu bir kez yap. Zamanlamaların silinmez, sen seçene kadar bekler.</p>
+<h4>Size nasıl ulaşırım?</h4>
+<p><a href="mailto:daymargin@icloud.com">daymargin@icloud.com</a> adresine yaz. iPhone modelini ve iOS sürümünü belirt. Lütfen uygulama adı veya özel içerik içeren ekran görüntüsü gönderme.</p>
+<h3>Gizlilik</h3>
+<p>Daymargin'in verileri nasıl işlediği <a href="privacy.html#tr">gizlilik politikasında</a> anlatılır.</p>
+<p class="top"><a href="#top">↑ Başa dön</a></p>
+</section>
+<footer><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="mailto:daymargin@icloud.com">daymargin@icloud.com</a></footer>
+</main>
+</body>
+</html>
